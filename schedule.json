@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "configurationVersion": "2026-27-calendar-12",
-  "updatedAt": "2026-09-29T23:21:04Z",
+  "configurationVersion": "2026-27-calendar-13",
+  "updatedAt": "2026-10-08T12:04:31Z",
   "timeZoneIdentifier": "America/New_York",
   "bellOffsetSeconds": -13,
   "metadata": {
@@ -155,7 +155,7 @@
     },
     {
       "date": "2026-10-08",
-      "dayType": "gold-day"
+      "dayType": "ado"
     },
     {
       "date": "2026-10-09",
@@ -2324,6 +2324,23 @@
           "id": "orientation-ice-cream-social",
           "canonicalName": "Ice Cream Social",
           "start": "14:15",
+          "end": "14:30"
+        }
+      ]
+    },
+    {
+      "id": "ado",
+      "displayName": "Advisee Day Out",
+      "isStudentDay": true,
+      "schoolHours": {
+        "start": "08:00",
+        "end": "14:30"
+      },
+      "sharedEvents": [
+        {
+          "id": "ado-advisee-day-out",
+          "canonicalName": "Advisee Day Out",
+          "start": "08:00",
           "end": "14:30"
         }
       ]
